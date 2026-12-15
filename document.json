@@ -1,0 +1,735 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "大不列顛藥學會榮譽會員證書（1887） / Pharmaceutical Society of Great Britain, Honorary Membership Certificate (1887) — Wellcome Collection, EPH++74:16",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "This is to certify that ... of ... has been duly elected an honorary member of the Pharmaceutical Society of Great Britain : incorporated by royal charter A.D. 1843, charter confirmed by Parliament 1852.",
+    "catalogue": "https://wellcomecollection.org/works/pz7hxsns",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b28573006",
+    "manifest_sha256": "08355b266ddb686d0ddcb6c65163429e9df954b86402c66c51dbdf233cf37e18",
+    "institution": "Wellcome Collection",
+    "shelfmark": "EPH++74:16; b28573006",
+    "language": "en"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b28573006/canvases/B28573006.JP2",
+      "label": "1",
+      "image_sha256": "2d89550fc3700716f5f257b53df4bf564396d37405fb9a0724f524aa1297c44b",
+      "state": "reviewed",
+      "note": "The first panel interleaves engraved lettering and a filled name, qualifications and location. Read the small qualification line under the right end of the name before the line below. The engraving runs down the light rectangle through multiple type sizes, including the tiny second OF. Darker signatures precede the engraved offices. The calendar date belongs to the registration entry, distinct from the marginal charter dates. Read the inner and outer arc once each, from lower left upward to the right. The arc gives dates of the charter and parliamentary confirmation. The pedestal panel has four corner devices. At lower right a closed inverted triangle meets an R-like loop. It is described as a sign and is excluded from the reading text. The thin line at left beneath the engraved border is the drawing credit. Both original and contrast views were compared. A matching small line at the lower right is an engraving credit. The shallow point after the y is particularly difficult to distinguish. The circular embossing carries separate text around its rim, on a small folded band and in three lines at its foot. Across the vertical crease, several letters cannot be established. No motto supplied by analogy.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "This is to Certify",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            2018,
+            2419,
+            3592,
+            3031
+          ],
+          "region": "central-upper-panel"
+        },
+        {
+          "id": "p0001-r01-l002",
+          "text": "that Wm. Turner Thiselton-Dyer, C.M.G.,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 16,
+              "end": 30,
+              "reading": "Thiselton-Dyer",
+              "reason": "The fold obscures a join and the surname connector is extremely short, closer to a raised dash or dot.",
+              "candidates": [
+                "Thiselton.Dyer",
+                "Thiselton Dyer"
+              ]
+            },
+            {
+              "start": 32,
+              "end": 39,
+              "reading": "C.M.G.,",
+              "reason": "The last small point and descending mark are against engraved leaves.",
+              "candidates": [
+                "C.M.G,"
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 6,
+              "kind": "superscript",
+              "form": "m",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The m of Wm. stands above the baseline. A very short dark stroke separates the two parts of the surname.",
+          "source_region_bbox": [
+            2018,
+            2419,
+            3592,
+            3031
+          ],
+          "region": "central-upper-panel",
+          "table_cells": {
+            "name": "Wm. Turner Thiselton-Dyer",
+            "honour": "C.M.G."
+          }
+        },
+        {
+          "id": "p0001-r01-l003",
+          "text": "M.A., B.Sc., F.R.S., ETC.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2018,
+            2419,
+            3592,
+            3031
+          ],
+          "region": "central-upper-panel",
+          "structural_note": "A compact, right-aligned continuation of the written qualifications."
+        },
+        {
+          "id": "p0001-r01-l004",
+          "text": "of the Royal Gardens,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2018,
+            2419,
+            3592,
+            3031
+          ],
+          "region": "central-upper-panel",
+          "source_segments": [
+            "of",
+            "the Royal Gardens,"
+          ]
+        },
+        {
+          "id": "p0001-r01-l005",
+          "text": "Kew,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2018,
+            2419,
+            3592,
+            3031
+          ],
+          "region": "central-upper-panel",
+          "table_cells": {
+            "location": "Kew"
+          }
+        },
+        {
+          "id": "p0001-r02-l001",
+          "text": "Has been duly elected an",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1899,
+            2980,
+            3592,
+            3591
+          ],
+          "region": "central-middle-panel"
+        },
+        {
+          "id": "p0001-r02-l002",
+          "text": "HONORARY MEMBER",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            2980,
+            3592,
+            3591
+          ],
+          "region": "central-middle-panel"
+        },
+        {
+          "id": "p0001-r02-l003",
+          "text": "OF THE",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            2980,
+            3592,
+            3591
+          ],
+          "region": "central-middle-panel"
+        },
+        {
+          "id": "p0001-r02-l004",
+          "text": "PHARMACEUTICAL SOCIETY",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            2980,
+            3592,
+            3591
+          ],
+          "region": "central-middle-panel"
+        },
+        {
+          "id": "p0001-r02-l005",
+          "text": "OF",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            2980,
+            3592,
+            3591
+          ],
+          "region": "central-middle-panel"
+        },
+        {
+          "id": "p0001-r02-l006",
+          "text": "Great Britain.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "diamond-shaped point",
+              "kind": "terminal-stop",
+              "position": "after Britain",
+              "after": 14,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1899,
+            2980,
+            3592,
+            3591
+          ],
+          "region": "central-middle-panel"
+        },
+        {
+          "id": "p0001-r03-l001",
+          "text": "M. Carteighe. President",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 13,
+              "reading": "M. Carteighe.",
+              "reason": "The high dot following M and joining strokes across the surname admit alternative segmentation.",
+              "candidates": [
+                "M'Cartighe.",
+                "M. Cartighe."
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "The first signature is followed by the office in lighter script.",
+          "source_region_bbox": [
+            1975,
+            3529,
+            3542,
+            4198
+          ],
+          "region": "central-lower-panel",
+          "table_cells": {
+            "signature": "M. Carteighe.",
+            "role": "President"
+          }
+        },
+        {
+          "id": "p0001-r03-l002",
+          "text": "T. P. Gostling Vice President",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 14,
+              "reading": "T. P. Gostling",
+              "reason": "The initial flourish meets the president’s signature and two tall strokes in the surname meet.",
+              "candidates": [
+                "J. P. Gostling",
+                "T. P. Gosling"
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "The second signature has two initials. The crossing strokes of the first extend beneath the signature above.",
+          "source_region_bbox": [
+            1975,
+            3529,
+            3542,
+            4198
+          ],
+          "region": "central-lower-panel",
+          "table_cells": {
+            "signature": "T. P. Gostling",
+            "role": "Vice President"
+          }
+        },
+        {
+          "id": "p0001-r03-l003",
+          "text": "Registered May 4, 1887.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            1975,
+            3529,
+            3542,
+            4198
+          ],
+          "region": "central-lower-panel",
+          "table_cells": {
+            "date": "May 4, 1887."
+          },
+          "source_segments": [
+            "Registered",
+            "May 4, 1887."
+          ]
+        },
+        {
+          "id": "p0001-r03-l004",
+          "text": "Richd Bremridge Sec.y",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 5,
+              "reading": "Richd",
+              "candidates": [
+                "Rich"
+              ],
+              "reason": "The smaller final loop runs into the initial capital of the surname."
+            },
+            {
+              "start": 6,
+              "end": 15,
+              "reading": "Bremridge",
+              "candidates": [
+                "Bremrige"
+              ],
+              "reason": "The dark return stroke passes over the last part of this compact surname."
+            },
+            {
+              "start": 16,
+              "end": 21,
+              "reading": "Sec.y",
+              "candidates": [
+                "Secy"
+              ],
+              "reason": "A low tick below the raised final letter is hard to separate from an engraved dot."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 4,
+              "kind": "superscript",
+              "form": "d",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            },
+            {
+              "after": 20,
+              "kind": "superscript",
+              "form": "y",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The first name is abbreviated in dark ink. The engraved office ends with a raised y and its descender.",
+          "source_region_bbox": [
+            1975,
+            3529,
+            3542,
+            4198
+          ],
+          "region": "central-lower-panel",
+          "table_cells": {
+            "signature": "Richd Bremridge",
+            "role": "Sec.y"
+          }
+        },
+        {
+          "id": "p0001-r04-l001",
+          "text": "INCORPORATED BY ROYAL CHARTER A.D. 1843.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "source_region_bbox": [
+            2898,
+            2376,
+            4002,
+            4370
+          ],
+          "region": "two-curved-lines",
+          "table_cells": {
+            "event": "INCORPORATED BY ROYAL CHARTER",
+            "year": "1843"
+          },
+          "structural_note": "Inner scroll, read upwards."
+        },
+        {
+          "id": "p0001-r04-l002",
+          "text": "CHARTER CONFIRMED BY PARLIAMENT 1852.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "source_region_bbox": [
+            2898,
+            2376,
+            4002,
+            4370
+          ],
+          "region": "two-curved-lines",
+          "table_cells": {
+            "event": "CHARTER CONFIRMED BY PARLIAMENT",
+            "year": "1852"
+          },
+          "structural_note": "Outer scroll, read upwards."
+        },
+        {
+          "id": "p0001-r05-l001",
+          "text": "▽R",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reading": "▽R",
+              "reason": "Graphic approximation only. The triangle could form part of a monogram or a nonalphabetic device.",
+              "candidates": [
+                "VR",
+                "R"
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "structural_note": "The two characters are a graphic approximation, not an established lexical reading.",
+          "source_region_bbox": [
+            660,
+            4441,
+            4716,
+            5688
+          ],
+          "region": "pedestal-and-devices",
+          "graphic_observations": "The other three corners show an upright triangle with a crossbar, crescent and circle surmounted by a cross. The lower right sign appears attached to an R-shaped loop."
+        },
+        {
+          "id": "p0001-r06-l001",
+          "text": "Drawn by H. P. Briggs, R. A.",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 15,
+              "end": 22,
+              "reading": "Briggs,",
+              "candidates": [
+                "Briggs."
+              ],
+              "reason": "The tiny low stroke after the surname nearly merges with the final letter."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_region_bbox": [
+            366,
+            6078,
+            1602,
+            6374
+          ],
+          "region": "lower-left-fine-print"
+        },
+        {
+          "id": "p0001-r07-l001",
+          "text": "Engraved by Henry. C. Shenton.",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 12,
+              "end": 18,
+              "reading": "Henry.",
+              "reason": "Point after the descender may be a speck rather than punctuation.",
+              "candidates": [
+                "Henry"
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "imprint",
+          "source_region_bbox": [
+            4112,
+            6067,
+            5262,
+            6334
+          ],
+          "region": "lower-right-fine-print"
+        },
+        {
+          "id": "p0001-r08-l001",
+          "text": "PHARMACEUTICAL SOCIETY OF GREAT BRITAIN",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 14,
+              "reading": "PHARMACEUTICAL",
+              "reason": "Several shallow letters on the left arc almost disappear into the relief.",
+              "candidates": []
+            },
+            {
+              "start": 23,
+              "end": 31,
+              "reading": "OF GREAT",
+              "reason": "The fold across the upper rim and very shallow capitals interfere with these short words.",
+              "candidates": []
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Outer embossed arc, read clockwise from the lower left.",
+          "source_region_bbox": [
+            2226,
+            5647,
+            3201,
+            6521
+          ],
+          "region": "low-center-embossing"
+        },
+        {
+          "id": "p0001-r08-l002",
+          "text": "HABENDA RATIO VALET□",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 7,
+              "reading": "HABENDA",
+              "candidates": [
+                "□BENDA"
+              ],
+              "reason": "The opening strokes are extremely shallow and run into the edge of the ribbon."
+            },
+            {
+              "start": 14,
+              "end": 20,
+              "reading": "VALET□",
+              "candidates": [
+                "VALETUDINIS"
+              ],
+              "reason": "The folded part of the paper obscures the ending. Longer reading is a candidate only."
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 19,
+              "extent": "unknown",
+              "reason": "The relief at the right of the ribbon is interrupted by the paper fold."
+            }
+          ],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Small embossed ribbon below the shield.",
+          "source_region_bbox": [
+            2226,
+            5647,
+            3201,
+            6521
+          ],
+          "region": "low-center-embossing"
+        },
+        {
+          "id": "p0001-r08-l003",
+          "text": "INCORPORATED BY",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 13,
+              "end": 15,
+              "reading": "BY",
+              "candidates": [
+                "□Y"
+              ],
+              "reason": "Fold through the first letter of the second word."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "source_region_bbox": [
+            2226,
+            5647,
+            3201,
+            6521
+          ],
+          "region": "low-center-embossing"
+        },
+        {
+          "id": "p0001-r08-l004",
+          "text": "ROYAL CHARTER",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 6,
+              "end": 13,
+              "reading": "CHARTER",
+              "candidates": [
+                "CHART□"
+              ],
+              "reason": "The final two letters cross a wrinkle and the edge of a shadow."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "source_region_bbox": [
+            2226,
+            5647,
+            3201,
+            6521
+          ],
+          "region": "low-center-embossing"
+        },
+        {
+          "id": "p0001-r08-l005",
+          "text": "A D 1843",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 3,
+              "reading": "A D",
+              "reason": "The impression may include faint points.",
+              "candidates": [
+                "A.D."
+              ]
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "source_region_bbox": [
+            2226,
+            5647,
+            3201,
+            6521
+          ],
+          "region": "low-center-embossing"
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25220375",
+  "concept_doi": "10.5281/zenodo.25220374"
+}

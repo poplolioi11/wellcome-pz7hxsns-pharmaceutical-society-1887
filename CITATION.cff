@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "大不列顛藥學會榮譽會員證書（1887） / Pharmaceutical Society of Great Britain, Honorary Membership Certificate (1887) — Wellcome Collection, EPH++74:16",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "The Pharmaceutical Society of Great Britain registered this honorary membership certificate for William Turner Thiselton-Dyer of the Royal Gardens, Kew, on 4 May 1887. Held by Wellcome Collection (EPH++74:16), it places the recipient’s distinctions and officers’ signatures beside two curved inscriptions about the charter. The document offers evidence for the history of professional recognition in pharmacy and its links with botanical institutions. The transcription covers the single digitised face in 25 units. Diplomatic and reading-order TXT, JSON, TEI XML and annotation TSV link the text to the source through shared identifiers. Both AI readings were checked against the image. Uncertain readings are marked. No expert review has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "醫療職業",
+    "Medical Professions",
+    "歷史文書",
+    "Historical Documents",
+    "數位人文",
+    "Digital Humanities",
+    "藥學史",
+    "History of Pharmacy",
+    "英國醫學史",
+    "British Medical History",
+    "專業學會",
+    "Professional Societies",
+    "榮譽會員",
+    "Honorary Membership",
+    "植物學史",
+    "History of Botany",
+    "邱園",
+    "Kew Gardens",
+    "證書",
+    "Certificates"
+  ],
+  "doi": "10.5281/zenodo.25220375",
+  "url": "https://doi.org/10.5281/zenodo.25220375"
+}
